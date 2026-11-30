@@ -21811,3 +21811,5 @@ ts,game_id,listing_id,event,price,prev_price,section,row,seat,sold_delta
 2026-11-30T02:14:58+00:00,798,dbc1b6abd,listed,5.0,,Student,11,48,
 2026-11-30T02:14:58+00:00,770,0bc1ab9cc,removed,80.0,,,,,0
 2026-11-30T02:14:58+00:00,770,a3c1b1862,removed,80.0,,,,,0
+2026-11-30T02:20:07+00:00,798,9fc119171,removed,3.02,,STUDENT,29,38,0
+2026-11-30T02:20:07+00:00,770,0bc1ab9cc,listed,80.0,,,,,
