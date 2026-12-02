@@ -22505,3 +22505,4 @@ ts,game_id,listing_id,event,price,prev_price,section,row,seat,sold_delta
 2026-12-02T01:46:13+00:00,772,c3b42719f,price_change,69.99,74.99,,,,
 2026-12-02T01:51:23+00:00,769,5bc23b6e9,price_change,94.98,115.0,,,,
 2026-12-02T01:51:23+00:00,774,80c2d590f,listed,79.99,,,,,
+2026-12-02T01:56:36+00:00,770,5ec2d7a41,listed,96.0,,,,,
