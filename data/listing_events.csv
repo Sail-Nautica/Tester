@@ -22617,3 +22617,4 @@ ts,game_id,listing_id,event,price,prev_price,section,row,seat,sold_delta
 2026-12-02T20:40:08+00:00,769,15c3010c0,listed,150.0,,,,,
 2026-12-02T20:45:20+00:00,769,2ec3021e7,listed,110.0,,,,,
 2026-12-02T20:50:37+00:00,770,19c2f8522,removed,113.0,,,,,1
+2026-12-02T20:56:06+00:00,769,2ec3045d4,listed,99.99,,,,,
