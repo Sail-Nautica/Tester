@@ -24303,3 +24303,4 @@ ts,game_id,listing_id,event,price,prev_price,section,row,seat,sold_delta
 2026-12-18T20:05:25+00:00,800,80c4b6256,price_change,3.02,5.0,Student,31,63,
 2026-12-18T21:35:02+00:00,800,32c683606,listed,15.0,,Student,1,7,
 2026-12-18T21:45:35+00:00,800,b5c684845,listed,3.02,,STUDENT,29,55,
+2026-12-18T21:56:05+00:00,800,e8c65636b,removed,3.02,,Student,28,83,1
